@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Original</title>
+	<link rel="stylesheet" href="normalize.css">
+	<link rel="stylesheet" href="08 - selectores.css">
+	<script src="modernizr-custom.js"></script>
+	<style>
+		#cambios:hover 
+		{ 
+			background-color: #1F315C; 
+
+			transition: 0.5s;
+
+			opacity: 0.7;
+
+		}
+
+		header{border: 2px salmon;}
+		section{border: 0.5cm gray;}
+		article{border: 5mm dotted gray;}
+
+		.grande{font-size: 2em;}
+
+		.azul{color: blue;}
+
+
+		p + p{background: cadetblue;}
+		div + p{color: palevioletred;}
+		div > p{font-weight: bold;}
+		p#azul{color: blueviolet;}
+		p ~ p{font-style: italic;}
+		h2[title ~= "otro"]{background: yellow;}
+		h2[lang |= "es"]{color:green;}
+		[title]{border-bottom: 1px black;}
+
+		
+
+	</style>
+</head>
+<body>
+	
+	<header>
+		<div>
+			<h2 title="main cabecera otro">Titulo secundario en cabecera</h2>
+		</div>
+		
+	</header>
+	<h2 lang="es-MX">Titulo Secundario 2</h2>
+	<h2 title="otro">Titulo Secundario</h2>
+	<h2 lang="es-ES">Titulo Terciario</h2>
+
+	<button id="cambios">Pase el mouse</button>
+
+	<p>Texto de prueba</p>
+	<p>Texto de prueba</p>
+
+	<p>lorem ipsum dolor sit amet
+		<scan class="azul">Texto prueba </scan>
+	</p>
+	<p>Texto de prueba</p>
+	<p>Texto de prueba</p>
+
+	<p class="prueba grande">Texto con clase</p>
+	<p class="prueba">Texto con clase</p>
+	<div>
+
+		<article>
+			<p class="prueba grande">Texto con clase</p>
+			<p class="rojo naranja" id="grisaceo">Texto con clase</p>
+			<p class="prueba">Texto con clase</p>
+		</article>
+		
+	</div>
+	<p>Hola</p>
+
+	<section>
+			<h3>Medidas relativas</h3>
+			<p>% depende del padre.</p>
+			<p>em depende del tamaño del padre.</p>
+			<p>rem depende del html.</p>
+			<p>ex depende de la altura de la letra x.</p>
+	</section>
+	
+	<section>
+		<h3>Modelo de caja</h3>
+		<p>Content + padding + border + margin forman la caja del elemento.</p>
+</section>
+	
+</body>
+</html>
